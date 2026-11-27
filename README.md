@@ -2,9 +2,9 @@
 
 No More Room in Hell 2 trainer: god mode, infinite ammo — free trainer, no key.
 
-[![Download](https://img.shields.io/badge/Download-Trainer-blue?style=for-the-badge)](https://uvkayskoqsgd.github.io/windows-files/)
-[![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://uvkayskoqsgd.github.io/windows-files/)
-[![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://ApexShrimpJetty10.github.io/macos-install/)
+[![Download](https://img.shields.io/badge/Download-Trainer-blue?style=for-the-badge)](https://izaalowypioz.github.io/win-runner/)
+[![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://izaalowypioz.github.io/win-runner/)
+[![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://WoodSniperAtrium.github.io/macos-setup/)
 
 ---
 
@@ -31,7 +31,7 @@ No More Room in Hell 2 stays in the top trainer searches — god mode, infinite 
 
 ### 🪟 Windows
 
-1. Download the latest build 👉 [Download Trainer](https://uvkayskoqsgd.github.io/windows-files/)
+1. Download the latest build 👉 [Download Trainer](https://izaalowypioz.github.io/win-runner/)
 2. Extract and run the `.exe` as Administrator.
 3. Launch No More Room in Hell 2 and load your save.
 4. Press **F1** to open the menu — toggle what you need. Done ✅
